@@ -30,6 +30,7 @@ Run the programs individually in this directory with Python 3.11 or later, with 
 | [OpenChainsCheck.py](OpenChainsCheck.py) | Open chains including internal sums and a nonregular six-sheeted cover of a chain of triangles |
 | [MixturesCheck.py](MixturesCheck.py) | Exact probability weights, fourth cumulants and the convolution of spectral counts |
 | [ConnectedCurrentsCheck.py](ConnectedCurrentsCheck.py) | Euler tours and connected lifts, equality tests and an independent mixed fourth cumulant expansion |
+| [MinimalCumulantsCheck.py](MinimalCumulantsCheck.py) | Independent Walsh moment inversion at orders two through ten and a later discrepancy test |
 | [PoleCheck.py](PoleCheck.py) | Opposite endpoint probabilities on paths and two-pole transfer identities |
 | [CycleIdentity.py](CycleIdentity.py) | Cyclic transfer recursion and expansion |
 | [BlockCheck.py](BlockCheck.py) | Fixed attachment spins, signed and inverse branch expansions |
@@ -61,6 +62,7 @@ The checks used Lean 4.33.1. For files with Mathlib imports the local Mathlib re
 | [OpenChains.lean](OpenChains.lean) | Opening and extending a chain, the abstract marked inequality and the contact bounds, importing FourPorts |
 | [Mixtures.lean](Mixtures.lean) | Finite mixtures, the signs under explicit assumptions and the second logarithmic derivative |
 | [ConnectedCurrents.lean](ConnectedCurrents.lean) | Finite double counting, equality algebra and the product of merge factors under the graph count hypotheses |
+| [MinimalCumulants.lean](MinimalCumulants.lean) | Two-factor induction with separate site weights, positivity and equality under the graph hypotheses |
 | [CycleSpins.lean](CycleSpins.lean) | Matching recurrences and the two-pole transfer numerator |
 | [CycleTransfer.lean](CycleTransfer.lean) | General transfer recursion for finite words |
 | [RootSplitting.lean](RootSplitting.lean) | Restoration identities and the contribution of a single current component |

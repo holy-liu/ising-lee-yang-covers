@@ -26,7 +26,9 @@ A [path-tree bound](IsingCovers3/PathTree.md) gives a different sufficient condi
 
 [A four-replica inequality](IsingCovers3/FourReplicas.md) compares coefficients of squared partition moduli in a complex field sector, including a fourth-cumulant comparison with an even spin insertion. This extends the insertion result to **five active field sites on arbitrary graphs** and to **blocks of up to seven vertices** in arbitrary directions.
 
-## Fourth cumulants and shifted zeros
+## Weak coupling at all orders, fourth cumulants and shifted zeros
+
+[The leading term at every even order](IsingCovers3/MinimalCumulants.md) compares each rooted signed cumulant for every finite cover at weak coupling, allowing repeated marks and arbitrary positive edge costs. It characterizes equality of the leading coefficients and gives a strict test at the first possible later discrepancy.
 
 [Connected currents in arbitrary finite covers](IsingCovers3/ConnectedCurrents.md) gives a rooted lift inequality with a sharp equality test for every even positive number of marks. It compares the leading term of the negative mixed fourth cumulant in every finite cover at weak coupling.
 

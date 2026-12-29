@@ -1,0 +1,5 @@
+'MinimalCumulants.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MinimalCumulants.term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MinimalCumulants.sumTerms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MinimalCumulants.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+

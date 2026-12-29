@@ -1,0 +1,15 @@
+order 2 edges 2 base 1 rooted counts [(1, 8)]
+order 8 edges 0 base 272 rooted counts [(272, 2)]
+order 4 edges 2 base 4 rooted counts [(4, 4), (8, 4)]
+order 6 edges 3 base 16 rooted counts [(16, 8), (24, 8)]
+order 8 edges 3 base 128 rooted counts [(128, 8), (192, 8)]
+order 6 edges 5 base 16 rooted counts [(16, 32), (24, 32)]
+order 8 edges 4 base 48 rooted counts [(48, 16), (64, 16)]
+order 6 edges 4 base 64 rooted counts [(64, 8), (128, 16), (192, 8)]
+order 6 edges 5 base 16 rooted counts [(16, 64)]
+order 10 edges 3 base 1024 rooted counts [(1024, 8), (1536, 8)]
+One exceptional edge, order 2 base -2 lift 2 gap 4
+One exceptional edge, order 4 base -4 lift 28 gap 32
+One exceptional edge, order 6 base -32 lift 512 gap 544
+order 6 edges 3 base 16 rooted counts [(16, 17), (24, 28)]
+
