@@ -12,6 +12,7 @@ Run the programs individually in this directory with Python 3.11 or later, with 
 | [RootedSeries.py](RootedSeries.py) | Exact leading gaps and counts of lifted sections |
 | [HighFieldCheck.py](HighFieldCheck.py) | Spin polynomials, duplicated currents and the field derivative |
 | [ReconnectionCheck.py](ReconnectionCheck.py) | Two and three copies, including the asymmetric counterexample |
+| [PoleCheck.py](PoleCheck.py) | Opposite endpoint probabilities on paths and two-pole transfer identities |
 | [CycleIdentity.py](CycleIdentity.py) | Cyclic transfer recursion and expansion |
 | [BlockCheck.py](BlockCheck.py) | Fixed attachment spins, signed and inverse branch expansions |
 | [ExplorationCheck.py](ExplorationCheck.py) | Full polynomial numerator after paired-spin exploration |
@@ -24,6 +25,7 @@ The checks used Lean 4.33.1. For files with Mathlib imports the local Mathlib re
 | --- | --- |
 | [HighField.lean](HighField.lean) | Abstract induction from the coefficient identities and sign-preserving integration hypotheses |
 | [Matching.lean](Matching.lean) | One exceptional matching, the algebraic comparison and its cone implication |
+| [CycleSpins.lean](CycleSpins.lean) | Matching recurrences and the two-pole transfer numerator |
 | [CycleTransfer.lean](CycleTransfer.lean) | General transfer recursion for finite words |
 | [RootSplitting.lean](RootSplitting.lean) | Restoration identities and the contribution of a single current component |
 | [Triangle.lean](Triangle.lean) | Polynomial inequality in the triangle proof |

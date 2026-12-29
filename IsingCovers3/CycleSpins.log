@@ -1,0 +1,4 @@
+'CycleSpins.transfer_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleSpins.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleSpins.pole_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+

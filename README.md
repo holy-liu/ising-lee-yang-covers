@@ -22,6 +22,7 @@ Let $x$ lie above $a$ under $H\to G$. Write $g_{X,v}=\langle\sigma_v\rangle/\tan
 * [Double covers and blocks](IsingCovers3/BlockCovers.md) proves the individual rooted comparison at every order if each block has no two vertex-disjoint cycles that switch sheets. The note also gives the strictness threshold.
 * [Root splitting](IsingCovers3/RootSplitting.md) proves two local operations and a coefficientwise path-tree comparison.
 * [Two or three reconnections](IsingCovers3/Reconnection.md) compares core magnetizations and internal sums at all orders. It includes a counterexample to a pointwise strengthening outside the covering setting.
+* [Two marked spins on a lifted cycle](IsingCovers3/CycleSpins.md) proves a two-point estimate and the rooted moment comparison for every finite cover of $K_{2,3}$. The [opposite boundary inequality](IsingCovers3/OppositePins.md) is the path input.
 * [Cyclic reconnection](IsingCovers3/CycleRatio.md) gives a partition-ratio result at arbitrary permutation lengths, including all finite covers of cactus graphs.
 
 ## Zero-field cumulants
