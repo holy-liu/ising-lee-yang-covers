@@ -1,0 +1,2 @@
+'TriangleResponse.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleResponse.two_hubs' depends on axioms: [propext, Classical.choice, Quot.sound]

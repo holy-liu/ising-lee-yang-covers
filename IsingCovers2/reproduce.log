@@ -1,0 +1,21 @@
+verified flow_0_0.log
+verified flow_0_1.log
+verified flow_0_2.log
+verified flow_1_0.log
+verified flow_1_1.log
+verified flow_1_2.log
+verified flow_2_0.log
+verified flow_2_1.log
+verified flow_2_2.log
+verified flow_3_0.log
+verified flow_3_1.log
+verified flow_3_2.log
+Connected words and class counts verified.
+Admissible sectors per instance 64 coefficients per sector 531441
+Classes requiring more than raw positivity for some root 110
+flow 1344
+recurse 67426403
+negatives_before 14686464
+minimum_before -48
+with_raw_negatives 1291
+Verified by flow for all 12 root choices, with direct expansion matched for 0 of 12.

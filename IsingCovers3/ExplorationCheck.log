@@ -1,0 +1,5 @@
+Full polynomial numerator identities: 19
+Residual spin set sizes and counts: [(1, 1820), (3, 986), (5, 81), (7, 1)]
+Summed coefficient checks through degree 16: 323
+PASS
+

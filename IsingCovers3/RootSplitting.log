@@ -1,0 +1,6 @@
+'RootSplitting.split_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSplitting.monotone_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSplitting.monotone_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSplitting.exterior_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSplitting.exterior_contribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+

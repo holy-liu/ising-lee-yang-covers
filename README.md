@@ -1,0 +1,36 @@
+# Lee–Yang zeros and rooted moments of Ising graph covers
+
+**Research notes by [holy-liu](https://github.com/holy-liu), developed with OpenAI Codex · 29 December 2026 · Preliminary and open to independent review**
+
+Does a finite graph cover move the first Lee–Yang zero of a ferromagnetic Ising model closer to the positive real axis? Yusuke Watanabe's [covering conjecture](https://arxiv.org/abs/2612.02542) asks for the comparison in every nonnegative field direction, with equality only for trivial covers. This repository studies specific cases and several stronger coefficient questions. **The general covering conjecture and the general pointwise moment conjecture remain open in this work.**
+
+## First zeros
+
+The [main manuscript](IsingCovers2/K34.md) gives a computer-assisted proof for every **three-sheeted cover of $K_{3,4}$**, for twelve independently variable positive edge couplings and every nonzero nonnegative field direction. The first zero decreases strictly for every nontrivial cover.
+
+The proof reduces the continuous problem to signs of integer coefficients. The [audit](IsingCovers2/audit.log) covers 112 connected representatives and twelve choices of root and lift per representative. The direct expansion counts 45,712,429,056 transformed coefficient positions, all nonnegative. A second program verifies the sign condition recursively and agrees on the raw counts and minima. See the [reproduction guide](IsingCovers2/README.md) and the [direct spin check](IsingCovers2/spin_check.log). The construction builds on Watanabe's reduction and Scott Schubr's [five-parameter result and related families](https://research.luminaryoddities.org/LO-2026-0437/v/3/files/first_lee_yang_zeros_three_sheeted_covers_k34_ed3.pdf).
+
+A [path-tree bound](IsingCovers3/PathTree.md) gives a different sufficient condition for arbitrary finite covers. A [deletion criterion](IsingCovers2/Deletion.md) deals with certain covers of $K_{3,4}$ at any degree. The [five-vertex reduction](IsingCovers3/FiveVertices.md) isolates a remaining hypothesis for the unrestricted degree problem. Its general hypothesis is unproved.
+
+## High-field series
+
+Let $x$ lie above $a$ under $H\to G$. Write $g_{X,v}=\langle\sigma_v\rangle/\tanh h$ in a common field $h$ and expand at $w=\operatorname{sech}^2h=0$. Watanabe's Conjecture 12.11 asks if every coefficient of $g_{H,x}-g_{G,a}$ is nonnegative.
+
+* [Coefficientwise coupling monotonicity](IsingCovers3/HighField.md) gives the current expansion used in these notes. It also proves the rooted comparison for one arbitrary exceptional matching, and the normalized partition-ratio comparison for every double cover.
+* [Moment sums](IsingCovers3/MomentSums.md) proves that $(g_{H,x}-g_{G,a})/(1-w)^r$ has nonnegative coefficients for every finite cover, where $r$ is the cycle rank of the connected base minus one, truncated below at zero. In rank two this controls every partial sum. It also gives an individual coefficient range.
+* [The first two unequal moments](IsingCovers3/RootedSeries.md) gives exact leading formulas for arbitrary covers.
+* [Double covers and blocks](IsingCovers3/BlockCovers.md) proves the individual rooted comparison at every order if each block has no two vertex-disjoint cycles that switch sheets. The note also gives the strictness threshold.
+* [Root splitting](IsingCovers3/RootSplitting.md) proves two local operations and a coefficientwise path-tree comparison.
+* [Two or three reconnections](IsingCovers3/Reconnection.md) compares core magnetizations and internal sums at all orders. It includes a counterexample to a pointwise strengthening outside the covering setting.
+* [Cyclic reconnection](IsingCovers3/CycleRatio.md) gives a partition-ratio result at arbitrary permutation lengths, including all finite covers of cactus graphs.
+
+## Zero-field cumulants
+
+[The triangle comparison](IsingCovers3/Triangle.md) is a two-fixed-spin covariance inequality with fibre sums. [Rooted cumulants](IsingCovers3/Rooted.md) applies it to all simple bases on at most four vertices and gives a reduction from repeated marks to distinct labels.
+
+## Verification and scope
+
+The proofs are in English. **Lean checks selected lemmas.** The graph-theoretic reductions, analytic proofs and the full computer-assisted theorem have not been formalized end to end. Exact finite checks support the manuscripts and are distinguished from proofs valid in all cases. No peer review or endorsement by the authors of the cited works is implied.
+
+The [analytic verification guide](IsingCovers3/README.md) lists the checks and software versions. SHA256SUMS at the repository root covers the distributed files other than itself. Comments, corrections and independent replications are welcome.
+

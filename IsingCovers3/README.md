@@ -1,0 +1,36 @@
+# Analytic notes and verification
+
+Read the [repository overview](../README.md) for the statements and dependencies. The term "positive" in the series comparisons refers to nonnegative Taylor coefficients, with strictness specified separately. A partition ratio, its logarithm, a sum of rooted moments and a single rooted moment are different assertions.
+
+## Exact checks
+
+Run the programs individually in this directory with Python 3.11 or later, with assertions enabled. They use the standard library. Some import helpers from other files in this directory. The corresponding logs contain the expected summaries.
+
+| Program | Check |
+| --- | --- |
+| [TriangleCertificate.py](TriangleCertificate.py) | Integer polynomial certificates for the triangle inequality |
+| [RootedSeries.py](RootedSeries.py) | Exact leading gaps and counts of lifted sections |
+| [HighFieldCheck.py](HighFieldCheck.py) | Spin polynomials, duplicated currents and the field derivative |
+| [ReconnectionCheck.py](ReconnectionCheck.py) | Two and three copies, including the asymmetric counterexample |
+| [CycleIdentity.py](CycleIdentity.py) | Cyclic transfer recursion and expansion |
+| [BlockCheck.py](BlockCheck.py) | Fixed attachment spins, signed and inverse branch expansions |
+| [ExplorationCheck.py](ExplorationCheck.py) | Full polynomial numerator after paired-spin exploration |
+
+## Lean
+
+The checks used Lean 4.33.1. For files with Mathlib imports the local Mathlib revision was [0df444a360eaa60ab8c11dca51a86af692955474](https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474). These are standalone modules. Their statements record exactly which hypotheses they use.
+
+| Module | Scope |
+| --- | --- |
+| [HighField.lean](HighField.lean) | Abstract induction from the coefficient identities and sign-preserving integration hypotheses |
+| [Matching.lean](Matching.lean) | One exceptional matching, the algebraic comparison and its cone implication |
+| [CycleTransfer.lean](CycleTransfer.lean) | General transfer recursion for finite words |
+| [RootSplitting.lean](RootSplitting.lean) | Restoration identities and the contribution of a single current component |
+| [Triangle.lean](Triangle.lean) | Polynomial inequality in the triangle proof |
+| [PathTree.lean](PathTree.lean) | Scalar and combinatorial steps of the free tree argument |
+| [FiveVertices.lean](FiveVertices.lean) | Intermediate steps of the conditional reduction |
+
+For example, with this directory on LEAN_PATH, run `lean -j 1 -o CycleTransfer.olean CycleTransfer.lean`, then `leanchecker --verbose CycleTransfer`. For Mathlib modules use the corresponding Lake environment and include the module directory on LEAN_PATH. The .log files record the compiler output and the .replay files record successful checker runs. No compiled binaries are distributed.
+
+See [the three-sheeted calculation](../IsingCovers2/README.md) for the independent C programs and three further Lean files used in that part of the project.
+

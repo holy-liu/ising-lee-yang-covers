@@ -1,0 +1,3 @@
+'CycleTransfer.cyclic_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleTransfer.prepending' depends on axioms: [propext, Classical.choice, Quot.sound]
+

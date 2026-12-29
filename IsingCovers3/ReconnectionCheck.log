@@ -1,0 +1,5 @@
+32 instances through order 18
+individual internal sites with a negative gap outside the assertion: 32
+asymmetric example, order 2 in w: [Fraction(-3, 256), Fraction(93, 1024)]
+PASS
+

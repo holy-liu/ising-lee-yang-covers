@@ -1,0 +1,4 @@
+'FreePathTree.average_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreePathTree.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreePathTree.increment_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreePathTree.shift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
