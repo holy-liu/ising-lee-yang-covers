@@ -16,6 +16,8 @@ A [path-tree bound](IsingCovers3/PathTree.md) gives a different sufficient condi
 
 [The pinned phase comparison](IsingCovers3/PinnedPhase.md) addresses Watanabe's Conjecture 12.1. It proves the half-turn bound with an equality criterion for double covers satisfying component tests at the mark. For cyclic repetitions of a single vertex cut it counts all zeros up to the first base zero and gives an exact phase formula. This part applies to every repetition length.
 
+[Two attachment vertices](IsingCovers3/Junctions.md) extends the half-turn and equality tests recursively to graphs with two branches attached at distinct vertices of a region with trivial transport. A seven-vertex example has two disjoint negative cycles and an earlier zero in the restricted cover.
+
 ## High-field series
 
 Let $x$ lie above $a$ under $H\to G$. Write $g_{X,v}=\langle\sigma_v\rangle/\tanh h$ in a common field $h$ and expand at $w=\operatorname{sech}^2h=0$. Watanabe's Conjecture 12.11 asks if every coefficient of $g_{H,x}-g_{G,a}$ is nonnegative.

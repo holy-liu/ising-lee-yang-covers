@@ -15,6 +15,7 @@ Run the programs individually in this directory with Python 3.11 or later, with 
 | [ThetaCheck.py](ThetaCheck.py) | Rooted moments for all three shapes of the rank-two core |
 | [DecoratedCheck.py](DecoratedCheck.py) | Paths carrying trees and polynomial multipliers for rooted branches |
 | [PinnedPhaseCheck.py](PinnedPhaseCheck.py) | Double-cover angles and cyclic marked derivatives modulo the base polynomial |
+| [JunctionsCheck.py](JunctionsCheck.py) | Integer spin sums for a seven-vertex example and two attachment vertices |
 | [PoleCheck.py](PoleCheck.py) | Opposite endpoint probabilities on paths and two-pole transfer identities |
 | [CycleIdentity.py](CycleIdentity.py) | Cyclic transfer recursion and expansion |
 | [BlockCheck.py](BlockCheck.py) | Fixed attachment spins, signed and inverse branch expansions |
@@ -31,6 +32,7 @@ The checks used Lean 4.33.1. For files with Mathlib imports the local Mathlib re
 | [Theta.lean](Theta.lean) | Bridge motion, conditional row identities and the two restoration numerators |
 | [Decorated.lean](Decorated.lean) | Spectral comparison with a nonnegative polynomial of arbitrary degree |
 | [PinnedPhase.lean](PinnedPhase.lean) | Trace and differentiated recurrences at a zero of the base |
+| [Junctions.lean](Junctions.lean) | Spin-product factors, orientation of a segment and endpoint selection in arbitrary dimension |
 | [CycleSpins.lean](CycleSpins.lean) | Matching recurrences and the two-pole transfer numerator |
 | [CycleTransfer.lean](CycleTransfer.lean) | General transfer recursion for finite words |
 | [RootSplitting.lean](RootSplitting.lean) | Restoration identities and the contribution of a single current component |

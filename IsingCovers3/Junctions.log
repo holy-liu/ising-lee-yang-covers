@@ -1,0 +1,7 @@
+'Junctions.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Junctions.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Junctions.two_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Junctions.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Junctions.orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Junctions.select_corner' depends on axioms: [propext, Quot.sound]
+
