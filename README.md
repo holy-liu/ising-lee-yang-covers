@@ -4,6 +4,10 @@
 
 Does a finite graph cover move the first Lee–Yang zero of a ferromagnetic Ising model closer to the positive real axis? Yusuke Watanabe's [covering conjecture](https://arxiv.org/abs/2612.02542) asks for the comparison in every nonnegative field direction, with equality only for trivial covers. This repository studies specific cases and several stronger coefficient questions. **The general covering conjecture and the general pointwise moment conjecture remain open in this work.**
 
+## Spin insertions on arbitrary graphs
+
+[Spin insertions move the first Lee–Yang zero toward the origin](IsingCovers3/SpinInsertion.md) proves a comparison on **every finite connected graph** with positive ferromagnetic couplings, in every nonzero nonnegative field direction. Inserting any even product of spins cannot delay the first zero. For a nonempty insertion and a fully positive direction the inequality is strict. For directions with zero coordinates, a blockwise parity criterion classifies equality. The proof uses an equation on the ordinary first-zero surface. It also removes the attachment count in the recursive double-cover test below. This single-graph theorem supersedes the size bounds in the earlier insertion notes.
+
 ## First zeros
 
 The [main manuscript](IsingCovers2/K34.md) gives a computer-assisted proof for every **three-sheeted cover of $K_{3,4}$**, for twelve independently variable positive edge couplings and every nonzero nonnegative field direction. The first zero decreases strictly for every nontrivial cover.

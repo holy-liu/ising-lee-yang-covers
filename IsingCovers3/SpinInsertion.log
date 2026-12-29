@@ -1,0 +1,9 @@
+'SpinInsertion.implicitBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinInsertion.numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinInsertion.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinInsertion.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinInsertion.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinInsertion.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinInsertion.tripleZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinInsertion.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+

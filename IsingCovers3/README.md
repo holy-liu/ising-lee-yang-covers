@@ -18,6 +18,7 @@ Run the programs individually in this directory with Python 3.11 or later, with 
 | [JunctionsCheck.py](JunctionsCheck.py) | Integer spin sums for a seven-vertex example and two attachment vertices |
 | [TwistDescentCheck.py](TwistDescentCheck.py) | Even spin insertions at exact first-zero boundaries and split identities |
 | [FourReplicaChecks.py](FourReplicaChecks.py) | Sixteen states, mixed expansion coefficients, fourth cumulants and five active angles |
+| [SpinInsertionCheck.py](SpinInsertionCheck.py) | Exact signs and equality by block projections for 97,920 spin insertions |
 | [PoleCheck.py](PoleCheck.py) | Opposite endpoint probabilities on paths and two-pole transfer identities |
 | [CycleIdentity.py](CycleIdentity.py) | Cyclic transfer recursion and expansion |
 | [BlockCheck.py](BlockCheck.py) | Fixed attachment spins, signed and inverse branch expansions |
@@ -37,6 +38,7 @@ The checks used Lean 4.33.1. For files with Mathlib imports the local Mathlib re
 | [Junctions.lean](Junctions.lean) | Spin-product factors, orientation of a segment and endpoint selection in arbitrary dimension |
 | [TwistDescent.lean](TwistDescent.lean) | Simultaneous zero algebra, weight deficit, two-edge bounds and obstruction counts |
 | [FourReplicas.lean](FourReplicas.lean) | Finite character sum with a quadratic sign on any translation-invariant list |
+| [SpinInsertion.lean](SpinInsertion.lean) | Implicit first-zero equation, maximum sign test, determinant and contact multiplicity |
 | [CycleSpins.lean](CycleSpins.lean) | Matching recurrences and the two-pole transfer numerator |
 | [CycleTransfer.lean](CycleTransfer.lean) | General transfer recursion for finite words |
 | [RootSplitting.lean](RootSplitting.lean) | Restoration identities and the contribution of a single current component |
