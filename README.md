@@ -18,6 +18,8 @@ A [path-tree bound](IsingCovers3/PathTree.md) gives a different sufficient condi
 
 [Two attachment vertices](IsingCovers3/Junctions.md) extends the half-turn and equality tests recursively to graphs with two branches attached at distinct vertices of a region with trivial transport. A seven-vertex example has two disjoint negative cycles and an earlier zero in the restricted cover.
 
+[Even spin insertions](IsingCovers3/TwistDescent.md) proves that inserting an even product of spins cannot delay the first zero if each block has cycle rank at most two or at most five vertices. An application gives the pinned half-turn bound and equality criterion for **all connected double covers of cactus graphs**. The comparison with insertions is on one graph and the application uses a covering map.
+
 ## High-field series
 
 Let $x$ lie above $a$ under $H\to G$. Write $g_{X,v}=\langle\sigma_v\rangle/\tanh h$ in a common field $h$ and expand at $w=\operatorname{sech}^2h=0$. Watanabe's Conjecture 12.11 asks if every coefficient of $g_{H,x}-g_{G,a}$ is nonnegative.

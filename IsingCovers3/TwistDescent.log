@@ -1,0 +1,9 @@
+'TwistDescent.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistDescent.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistDescent.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistDescent.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistDescent.series_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistDescent.series_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistDescent.low_rank' depends on axioms: [propext, Quot.sound]
+'TwistDescent.size' depends on axioms: [propext, Quot.sound]
+
