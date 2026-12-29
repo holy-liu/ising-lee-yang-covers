@@ -23,6 +23,7 @@ Run the programs individually in this directory with Python 3.11 or later, with 
 | [TwoTargetsCheck.py](TwoTargetsCheck.py) | Internal roots in copies with one or two boundary vertices, full polynomial numerator checks |
 | [ThreeSheetsCheck.py](ThreeSheetsCheck.py) | Three-sheeted numerator identities, pinning and a four-sheeted negative summand |
 | [BundleTreesCheck.py](BundleTreesCheck.py) | Parallel bundles and nontrivial permutations, exact high-field gaps and mixed cumulants through order six |
+| [PairedBranchesCheck.py](PairedBranchesCheck.py) | Paired correlation identities, cactus covers and an intermediate negative gap |
 | [PoleCheck.py](PoleCheck.py) | Opposite endpoint probabilities on paths and two-pole transfer identities |
 | [CycleIdentity.py](CycleIdentity.py) | Cyclic transfer recursion and expansion |
 | [BlockCheck.py](BlockCheck.py) | Fixed attachment spins, signed and inverse branch expansions |
@@ -47,6 +48,7 @@ The checks used Lean 4.33.1. For files with Mathlib imports the local Mathlib re
 | [TwoTargets.lean](TwoTargets.lean) | Contact multiplicities, two boundary signs and the cone implication |
 | [ThreeSheets.lean](ThreeSheets.lean) | Full fibre projection, pin algebra, abstract induction and the negative coefficient calculation |
 | [BundleTrees.lean](BundleTrees.lean) | The edge update, comparison at a zero-field centre and the branch attachment identity |
+| [PairedBranches.lean](PairedBranches.lean) | Two-site symmetry, parity over the occupied component and identification of opposite terminals |
 | [CycleSpins.lean](CycleSpins.lean) | Matching recurrences and the two-pole transfer numerator |
 | [CycleTransfer.lean](CycleTransfer.lean) | General transfer recursion for finite words |
 | [RootSplitting.lean](RootSplitting.lean) | Restoration identities and the contribution of a single current component |

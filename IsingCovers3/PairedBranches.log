@@ -1,0 +1,7 @@
+'PairedBranches.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedBranches.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedBranches.q_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedBranches.q_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedBranches.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedBranches.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+
