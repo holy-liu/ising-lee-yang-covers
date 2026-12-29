@@ -28,6 +28,8 @@ A [path-tree bound](IsingCovers3/PathTree.md) gives a different sufficient condi
 
 ## Fourth cumulants and shifted zeros
 
+[Connected currents in arbitrary finite covers](IsingCovers3/ConnectedCurrents.md) gives a rooted lift inequality with a sharp equality test for every even positive number of marks. It compares the leading term of the negative mixed fourth cumulant in every finite cover at weak coupling.
+
 [Directional fourth cumulants](IsingCovers3/Mixtures.md) compares the negative fourth cumulant in any nonnegative direction for **all double covers and towers of double covers**. A sum of squares and a coefficientwise nonnegative polynomial give the gap. The comparison extends to shifted reciprocal fourth powers of the directional zeros. Separate mixed labels remain open in general.
 
 ## High-field series

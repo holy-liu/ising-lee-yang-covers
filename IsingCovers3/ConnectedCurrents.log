@@ -1,0 +1,7 @@
+'ConnectedCurrents.sumBound' depends on axioms: [propext, Quot.sound]
+'ConnectedCurrents.sumTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConnectedCurrents.rooted' depends on axioms: [propext, Quot.sound]
+'ConnectedCurrents.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConnectedCurrents.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConnectedCurrents.chainBound' depends on axioms: [propext, Quot.sound]
+
