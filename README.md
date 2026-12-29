@@ -39,6 +39,7 @@ Let $x$ lie above $a$ under $H\to G$. Write $g_{X,v}=\langle\sigma_v\rangle/\tan
 * [Theta graphs and two joined cycles](IsingCovers3/Theta.md) proves the all-orders rooted moment comparison for every finite cover of a minimum-degree-two base of cycle rank two, with arbitrary path lengths. This includes a figure eight and a barbell.
 * [Tree attachments](IsingCovers3/Decorated.md) extends the rank-two theorem using a local polynomial test. In common field it allows any number of direct leaves and unrestricted trees at the junctions.
 * [Arbitrary groups at the root](IsingCovers3/StarGroups.md) proves the rooted high-field and signed cumulant comparisons at every lift of a vertex whose deletion trivializes the cover. The number of sheets, landing groups and edges per group are arbitrary.
+* [Interior roots with two boundary vertices](IsingCovers3/TwoTargets.md) gives both rooted comparisons for all lifts when the cover becomes trivial on deleting a fibre and each remaining copy touches at most two vertices of that fibre. In common field all coefficients from the first obstruction onward are strictly larger.
 * [Two marked spins on a lifted cycle](IsingCovers3/CycleSpins.md) proves a two-point estimate and the rooted moment comparison for every finite cover of $K_{2,3}$. The [opposite boundary inequality](IsingCovers3/OppositePins.md) is the path input.
 * [Cyclic reconnection](IsingCovers3/CycleRatio.md) gives a partition-ratio result at arbitrary permutation lengths, including all finite covers of cactus graphs.
 

@@ -1,0 +1,8 @@
+'TwoTargets.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoTargets.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoTargets.reducePower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoTargets.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoTargets.priority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoTargets.twoSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoTargets.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
