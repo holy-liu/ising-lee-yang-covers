@@ -1,0 +1,5 @@
+'PinnedPhase.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PinnedPhase.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PinnedPhase.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PinnedPhase.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+

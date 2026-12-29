@@ -12,6 +12,10 @@ The proof reduces the continuous problem to signs of integer coefficients. The [
 
 A [path-tree bound](IsingCovers3/PathTree.md) gives a different sufficient condition for arbitrary finite covers. A [deletion criterion](IsingCovers2/Deletion.md) deals with certain covers of $K_{3,4}$ at any degree. The [five-vertex reduction](IsingCovers3/FiveVertices.md) isolates a remaining hypothesis for the unrestricted degree problem. Its general hypothesis is unproved.
 
+## Pinned phases
+
+[The pinned phase comparison](IsingCovers3/PinnedPhase.md) addresses Watanabe's Conjecture 12.1. It proves the half-turn bound with an equality criterion for double covers satisfying component tests at the mark. For cyclic repetitions of a single vertex cut it counts all zeros up to the first base zero and gives an exact phase formula. This part applies to every repetition length.
+
 ## High-field series
 
 Let $x$ lie above $a$ under $H\to G$. Write $g_{X,v}=\langle\sigma_v\rangle/\tanh h$ in a common field $h$ and expand at $w=\operatorname{sech}^2h=0$. Watanabe's Conjecture 12.11 asks if every coefficient of $g_{H,x}-g_{G,a}$ is nonnegative.
