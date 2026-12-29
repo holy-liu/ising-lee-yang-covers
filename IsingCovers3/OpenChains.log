@@ -1,0 +1,10 @@
+'OpenChains.openLoop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenChains.extendRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenChains.extendLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenChains.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenChains.coneStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenChains.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenChains.countStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenChains.activeBound' depends on axioms: [propext, Quot.sound]
+'OpenChains.fullBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
