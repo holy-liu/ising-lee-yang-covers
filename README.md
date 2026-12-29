@@ -28,6 +28,8 @@ A [path-tree bound](IsingCovers3/PathTree.md) gives a different sufficient condi
 
 ## Weak coupling at all orders, fourth cumulants and shifted zeros
 
+[The first discrepancy on double covers](IsingCovers3/CriticalDouble.md) proves the strict **mixed fourth cumulant** comparison for all double covers and their towers with sufficiently small independent positive couplings and connected nontrivial lift. It identifies the first nonzero term of the gap for double covers, even if the two cumulants agree to leading order.
+
 [The leading term at every even order](IsingCovers3/MinimalCumulants.md) compares each rooted signed cumulant for every finite cover at weak coupling, allowing repeated marks and arbitrary positive edge costs. It characterizes equality of the leading coefficients and gives a strict test at the first possible later discrepancy.
 
 [Connected currents in arbitrary finite covers](IsingCovers3/ConnectedCurrents.md) gives a rooted lift inequality with a sharp equality test for every even positive number of marks. It compares the leading term of the negative mixed fourth cumulant in every finite cover at weak coupling.

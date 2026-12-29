@@ -1,0 +1,6 @@
+'CriticalDouble.activation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDouble.orderTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDouble.monotone' depends on axioms: [propext]
+'CriticalDouble.positive' depends on axioms: [propext, Quot.sound]
+'CriticalDouble.signs' does not depend on any axioms
+

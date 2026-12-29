@@ -1,0 +1,8 @@
+Three switches, sorted increments [0, 16, 0, 0] unsorted first two [0, -16]
+Edges 6 marks (0, 1, 2, 3) critical gaps [(40, 48), (64, 8)]
+Edges 3 marks (0, 1) critical gaps [(4, 6)]
+Edges 3 marks (0, 0, 0, 1) critical gaps [(32, 6)]
+Edges 6 marks (0, 1, 2, 3) critical gaps [(16, 8)]
+Edges 5 marks (0, 1, 2, 2) critical gaps [(64, 4)]
+Critical cases passed [('chains', 57), ('fixed', 80), ('random', 138)]
+

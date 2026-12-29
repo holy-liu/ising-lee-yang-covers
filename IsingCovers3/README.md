@@ -31,6 +31,7 @@ Run the programs individually in this directory with Python 3.11 or later, with 
 | [MixturesCheck.py](MixturesCheck.py) | Exact probability weights, fourth cumulants and the convolution of spectral counts |
 | [ConnectedCurrentsCheck.py](ConnectedCurrentsCheck.py) | Euler tours and connected lifts, equality tests and an independent mixed fourth cumulant expansion |
 | [MinimalCumulantsCheck.py](MinimalCumulantsCheck.py) | Independent Walsh moment inversion at orders two through ten and a later discrepancy test |
+| [CriticalDoubleCheck.py](CriticalDoubleCheck.py) | Critical supports on double covers, ordered increments and independent lifted site parity inversion |
 | [PoleCheck.py](PoleCheck.py) | Opposite endpoint probabilities on paths and two-pole transfer identities |
 | [CycleIdentity.py](CycleIdentity.py) | Cyclic transfer recursion and expansion |
 | [BlockCheck.py](BlockCheck.py) | Fixed attachment spins, signed and inverse branch expansions |
@@ -63,6 +64,7 @@ The checks used Lean 4.33.1. For files with Mathlib imports the local Mathlib re
 | [Mixtures.lean](Mixtures.lean) | Finite mixtures, the signs under explicit assumptions and the second logarithmic derivative |
 | [ConnectedCurrents.lean](ConnectedCurrents.lean) | Finite double counting, equality algebra and the product of merge factors under the graph count hypotheses |
 | [MinimalCumulants.lean](MinimalCumulants.lean) | Two-factor induction with separate site weights, positivity and equality under the graph hypotheses |
+| [CriticalDouble.lean](CriticalDouble.lean) | Square-zero update, order and sign algebra, and telescoping of positive increments given the component bounds |
 | [CycleSpins.lean](CycleSpins.lean) | Matching recurrences and the two-pole transfer numerator |
 | [CycleTransfer.lean](CycleTransfer.lean) | General transfer recursion for finite words |
 | [RootSplitting.lean](RootSplitting.lean) | Restoration identities and the contribution of a single current component |
