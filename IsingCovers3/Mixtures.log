@@ -1,0 +1,7 @@
+'Mixtures.cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.hessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+

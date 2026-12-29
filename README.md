@@ -26,6 +26,10 @@ A [path-tree bound](IsingCovers3/PathTree.md) gives a different sufficient condi
 
 [A four-replica inequality](IsingCovers3/FourReplicas.md) compares coefficients of squared partition moduli in a complex field sector, including a fourth-cumulant comparison with an even spin insertion. This extends the insertion result to **five active field sites on arbitrary graphs** and to **blocks of up to seven vertices** in arbitrary directions.
 
+## Fourth cumulants and shifted zeros
+
+[Directional fourth cumulants](IsingCovers3/Mixtures.md) compares the negative fourth cumulant in any nonnegative direction for **all double covers and towers of double covers**. A sum of squares and a coefficientwise nonnegative polynomial give the gap. The comparison extends to shifted reciprocal fourth powers of the directional zeros. Separate mixed labels remain open in general.
+
 ## High-field series
 
 Let $x$ lie above $a$ under $H\to G$. Write $g_{X,v}=\langle\sigma_v\rangle/\tanh h$ in a common field $h$ and expand at $w=\operatorname{sech}^2h=0$. Watanabe's Conjecture 12.11 asks if every coefficient of $g_{H,x}-g_{G,a}$ is nonnegative.

@@ -1,0 +1,9 @@
+3 vertices, 3 edges, 2 deletion sets, 15 fourth-order entries
+5 vertices, 6 edges, 8 deletion sets, 70 fourth-order entries
+6 vertices, 8 edges, 15 deletion sets, 126 fourth-order entries
+6 vertices, 15 edges, 30 deletion sets, 126 fourth-order entries
+7 vertices, 12 edges, 28 deletion sets, 210 fourth-order entries
+All 15 directional decompositions have two strictly positive terms
+All spectral convolutions agree through degree 24
+PASS
+
