@@ -21,6 +21,7 @@ Run the programs individually in this directory with Python 3.11 or later, with 
 | [SpinInsertionCheck.py](SpinInsertionCheck.py) | Exact signs and equality by block projections for 97,920 spin insertions |
 | [StarGroupsCheck.py](StarGroupsCheck.py) | Three-replica polynomial identity, positive weights and grouped star coefficients |
 | [TwoTargetsCheck.py](TwoTargetsCheck.py) | Internal roots in copies with one or two boundary vertices, full polynomial numerator checks |
+| [ThreeSheetsCheck.py](ThreeSheetsCheck.py) | Three-sheeted numerator identities, pinning and a four-sheeted negative summand |
 | [PoleCheck.py](PoleCheck.py) | Opposite endpoint probabilities on paths and two-pole transfer identities |
 | [CycleIdentity.py](CycleIdentity.py) | Cyclic transfer recursion and expansion |
 | [BlockCheck.py](BlockCheck.py) | Fixed attachment spins, signed and inverse branch expansions |
@@ -43,6 +44,7 @@ The checks used Lean 4.33.1. For files with Mathlib imports the local Mathlib re
 | [SpinInsertion.lean](SpinInsertion.lean) | Implicit first-zero equation, maximum sign test, determinant and contact multiplicity |
 | [StarGroups.lean](StarGroups.lean) | Three-replica numerator, odd projection and the gluing and field identities |
 | [TwoTargets.lean](TwoTargets.lean) | Contact multiplicities, two boundary signs and the cone implication |
+| [ThreeSheets.lean](ThreeSheets.lean) | Full fibre projection, pin algebra, abstract induction and the negative coefficient calculation |
 | [CycleSpins.lean](CycleSpins.lean) | Matching recurrences and the two-pole transfer numerator |
 | [CycleTransfer.lean](CycleTransfer.lean) | General transfer recursion for finite words |
 | [RootSplitting.lean](RootSplitting.lean) | Restoration identities and the contribution of a single current component |
