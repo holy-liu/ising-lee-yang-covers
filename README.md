@@ -1,6 +1,6 @@
 # Lee–Yang zeros and rooted moments of Ising graph covers
 
-**Research notes by [holy-liu](https://github.com/holy-liu), developed with OpenAI Codex · 29 December 2026 · Preliminary and open to independent review**
+**Research notes by [holy-liu](https://github.com/holy-liu), developed with OpenAI Codex · 29–30 December 2026 · Preliminary and open to independent review**
 
 Does a finite graph cover move the first Lee–Yang zero of a ferromagnetic Ising model closer to the positive real axis? Yusuke Watanabe's [covering conjecture](https://arxiv.org/abs/2612.02542) asks for the comparison in every nonnegative field direction, with equality only for trivial covers. This repository studies specific cases and several stronger coefficient questions. **The general covering conjecture and the general pointwise moment conjecture remain open in this work.**
 
@@ -22,6 +22,7 @@ Let $x$ lie above $a$ under $H\to G$. Write $g_{X,v}=\langle\sigma_v\rangle/\tan
 * [Double covers and blocks](IsingCovers3/BlockCovers.md) proves the individual rooted comparison at every order if each block has no two vertex-disjoint cycles that switch sheets. The note also gives the strictness threshold.
 * [Root splitting](IsingCovers3/RootSplitting.md) proves two local operations and a coefficientwise path-tree comparison.
 * [Two or three reconnections](IsingCovers3/Reconnection.md) compares core magnetizations and internal sums at all orders. It includes a counterexample to a pointwise strengthening outside the covering setting.
+* [Theta graphs and two joined cycles](IsingCovers3/Theta.md) proves the all-orders rooted moment comparison for every finite cover of a minimum-degree-two base of cycle rank two, with arbitrary path lengths. This includes a figure eight and a barbell.
 * [Two marked spins on a lifted cycle](IsingCovers3/CycleSpins.md) proves a two-point estimate and the rooted moment comparison for every finite cover of $K_{2,3}$. The [opposite boundary inequality](IsingCovers3/OppositePins.md) is the path input.
 * [Cyclic reconnection](IsingCovers3/CycleRatio.md) gives a partition-ratio result at arbitrary permutation lengths, including all finite covers of cactus graphs.
 
