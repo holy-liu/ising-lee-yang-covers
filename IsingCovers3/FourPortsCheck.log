@@ -1,0 +1,6 @@
+Reconnection instances: 36 root numerator identities: 144
+Distinct component and parity cases tested: 1134 nonzero: 796
+Coefficients checked through degree 14: 19170
+Four-sheeted cover (lifts, high-field comparisons, cumulants): (16, 448, 1280)
+PASS
+

@@ -1,0 +1,12 @@
+'FourPorts.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPorts.release' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPorts.releasedMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPorts.pairLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPorts.pairRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPorts.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPorts.tripleFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPorts.tripleLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPorts.tripleMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPorts.tripleAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPorts.ad' depends on axioms: [propext, Classical.choice, Quot.sound]
+

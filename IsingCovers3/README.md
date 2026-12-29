@@ -24,6 +24,7 @@ Run the programs individually in this directory with Python 3.11 or later, with 
 | [ThreeSheetsCheck.py](ThreeSheetsCheck.py) | Three-sheeted numerator identities, pinning and a four-sheeted negative summand |
 | [BundleTreesCheck.py](BundleTreesCheck.py) | Parallel bundles and nontrivial permutations, exact high-field gaps and mixed cumulants through order six |
 | [PairedBranchesCheck.py](PairedBranchesCheck.py) | Paired correlation identities, cactus covers and an intermediate negative gap |
+| [FourPortsCheck.py](FourPortsCheck.py) | Spin enumeration, paired-component expansions and rooted coefficients for up to four cyclic links |
 | [PoleCheck.py](PoleCheck.py) | Opposite endpoint probabilities on paths and two-pole transfer identities |
 | [CycleIdentity.py](CycleIdentity.py) | Cyclic transfer recursion and expansion |
 | [BlockCheck.py](BlockCheck.py) | Fixed attachment spins, signed and inverse branch expansions |
@@ -49,6 +50,7 @@ The checks used Lean 4.33.1. For files with Mathlib imports the local Mathlib re
 | [ThreeSheets.lean](ThreeSheets.lean) | Full fibre projection, pin algebra, abstract induction and the negative coefficient calculation |
 | [BundleTrees.lean](BundleTrees.lean) | The edge update, comparison at a zero-field centre and the branch attachment identity |
 | [PairedBranches.lean](PairedBranches.lean) | Two-site symmetry, parity over the occupied component and identification of opposite terminals |
+| [FourPorts.lean](FourPorts.lean) | Run transfers at all odd parities through four ports and release of an endpoint mark |
 | [CycleSpins.lean](CycleSpins.lean) | Matching recurrences and the two-pole transfer numerator |
 | [CycleTransfer.lean](CycleTransfer.lean) | General transfer recursion for finite words |
 | [RootSplitting.lean](RootSplitting.lean) | Restoration identities and the contribution of a single current component |
