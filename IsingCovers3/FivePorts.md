@@ -4,6 +4,8 @@
 
 We prove an unconditional inequality for a spin in an arbitrary exterior graph when two copies of a two-terminal network meet at a new vertex. We use it to handle a separated pair of positions in the [paired-core expansion](FourPorts.md). This gives a sufficient condition for cyclic reconnection at five sites. We give both a coupling test and a high-field application to paths. At six sites we exhibit a strictly negative individual term in the same expansion.
 
+**Update.** [Joining unequal rings](RingSplitting.md) removes the test from the conclusion of Theorem 2 by keeping a free ring of length three in the partition ratios. The sign of the original test on general networks is left open.
+
 ## 1. The two-arm inequality
 
 Use finite nonnegative ferromagnetic Ising couplings and either coefficient order of [FourPorts.md, Section 1](FourPorts.md). In the high-field order put $\lambda=\tanh h$, $z=\lambda^2=1-w$, and $g_v=m_v/\lambda$ for fields $n_v h$ with $n_v$ nonnegative integers. In the angular order put $\lambda=i$, $z=-1$, and $g_v=m_v/i$ for fields $iy_v$ expanded at the origin. Here $m_v=\langle\sigma_v\rangle$, $C_{uv}=\langle\sigma_u\sigma_v\rangle$ and $\chi_{uv}=C_{uv}-z g_u g_v$.

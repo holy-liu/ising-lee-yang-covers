@@ -26,6 +26,7 @@ Run the programs individually in this directory with Python 3.11 or later, with 
 | [PairedBranchesCheck.py](PairedBranchesCheck.py) | Paired correlation identities, cactus covers and an intermediate negative gap |
 | [FourPortsCheck.py](FourPortsCheck.py) | Spin enumeration, paired-component expansions and rooted coefficients for up to four cyclic links |
 | [FivePortsCheck.py](FivePortsCheck.py) | Exterior marks on two arms, five-link expansions and a six-port negative term |
+| [RingSplittingCheck.py](RingSplittingCheck.py) | One or two contacts at unequal lengths and mixed angular tests at two and five contacts |
 | [PoleCheck.py](PoleCheck.py) | Opposite endpoint probabilities on paths and two-pole transfer identities |
 | [CycleIdentity.py](CycleIdentity.py) | Cyclic transfer recursion and expansion |
 | [BlockCheck.py](BlockCheck.py) | Fixed attachment spins, signed and inverse branch expansions |
@@ -53,6 +54,7 @@ The checks used Lean 4.33.1. For files with Mathlib imports the local Mathlib re
 | [PairedBranches.lean](PairedBranches.lean) | Two-site symmetry, parity over the occupied component and identification of opposite terminals |
 | [FourPorts.lean](FourPorts.lean) | Run transfers at all odd parities through four ports and release of an endpoint mark |
 | [FivePorts.lean](FivePorts.lean) | Two-arm calculation, sign implication and the transfer reductions for five ports, importing FourPorts |
+| [RingSplitting.lean](RingSplitting.lean) | Ring splitting, a fixed-total induction, marked subtraction and a three-ring identity, importing FourPorts |
 | [CycleSpins.lean](CycleSpins.lean) | Matching recurrences and the two-pole transfer numerator |
 | [CycleTransfer.lean](CycleTransfer.lean) | General transfer recursion for finite words |
 | [RootSplitting.lean](RootSplitting.lean) | Restoration identities and the contribution of a single current component |
