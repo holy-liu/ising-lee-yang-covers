@@ -1,0 +1,10 @@
+'StarGroups.numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarGroups.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarGroups.oddPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarGroups.outerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarGroups.gluing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarGroups.attach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarGroups.field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarGroups.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarGroups.gapSum' depends on axioms: [propext]
+
