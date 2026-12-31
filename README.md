@@ -8,17 +8,15 @@ Does a finite graph cover move the first Lee–Yang zero of a ferromagnetic Isin
 
 [Spin insertions move the first Lee–Yang zero toward the origin](IsingCovers3/SpinInsertion.md) proves a comparison on **every finite connected graph** with positive ferromagnetic couplings, in every nonzero nonnegative field direction. Inserting any even product of spins cannot delay the first zero. For a nonempty insertion and a fully positive direction the inequality is strict. For directions with zero coordinates, a blockwise parity criterion classifies equality. The proof uses an equation on the ordinary first-zero surface. It also removes the attachment count in the recursive double-cover test below. This single-graph theorem supersedes the size bounds in the earlier insertion notes.
 
-## First zeros
+## Scope and prior work
 
-The [main manuscript](IsingCovers2/K34.md) gives a computer-assisted proof for every **three-sheeted cover of $K_{3,4}$**, for twelve independently variable positive edge couplings and every nonzero nonnegative field direction. The first zero decreases strictly for every nontrivial cover.
+[Watanabe, Theorem F](https://arxiv.org/pdf/2612.02542v2#page=5) covers every finite cover of $K_{3,n}$. The special-case calculation and the conditional reduction for $K_{3,4}$ have been withdrawn. The [deletion criterion](IsingCovers3/Deletion.md) applies to general bases with prescribed behaviour over each component after deletion. The [path-tree note](IsingCovers3/PathTree.md) includes a strictness test and a complex-field bound.
 
-The proof reduces the continuous problem to signs of integer coefficients. The [audit](IsingCovers2/audit.log) covers 112 connected representatives and twelve choices of root and lift per representative. The direct expansion counts 45,712,429,056 transformed coefficient positions, all nonnegative. A second program verifies the sign condition recursively and agrees on the raw counts and minima. See the [reproduction guide](IsingCovers2/README.md) and the [direct spin check](IsingCovers2/spin_check.log). The construction builds on Watanabe's reduction and Scott Schubr's [five-parameter result and related families](https://research.luminaryoddities.org/LO-2026-0437/v/3/files/first_lee_yang_zeros_three_sheeted_covers_k34_ed3.pdf).
-
-A [path-tree bound](IsingCovers3/PathTree.md) gives a different sufficient condition for arbitrary finite covers. A [deletion criterion](IsingCovers2/Deletion.md) deals with certain covers of $K_{3,4}$ at any degree. The [five-vertex reduction](IsingCovers3/FiveVertices.md) isolates a remaining hypothesis for the unrestricted degree problem. Its general hypothesis is unproved.
+We use Kazeshima's [rooted Ising responses](https://github.com/Kazeshima/solved-problems/tree/77e1c03e8180e4c69050f449edc698a1ba57ed3e/problems/ising-cover-responses) and [sharp successive moment gaps](https://github.com/Kazeshima/solved-problems/tree/32d7dc080548695f3084e20c0d18a6252b9ad85e/problems/ising-next-moment) as prior work. These include the first discrepancy, control of the next gap, comparison with one exceptional matching and the double-cover partition quotient. The separate manuscripts and certificates for the overlapping results have been retired. Shared expansions are recorded as background for the remaining arguments.
 
 ## Pinned phases
 
-[The pinned phase comparison](IsingCovers3/PinnedPhase.md) addresses Watanabe's Conjecture 12.1. It proves the half-turn bound with an equality criterion for double covers satisfying component tests at the mark. For cyclic repetitions of a single vertex cut it counts all zeros up to the first base zero and gives an exact phase formula. This part applies to every repetition length.
+[The pinned phase comparison](IsingCovers3/PinnedPhase.md) addresses Watanabe's Conjecture 12.1. It proves the half-turn bound with an equality criterion for double covers satisfying component tests at the mark. For cyclic repetitions of a single vertex cut it gives an exact phase formula. This part applies to every repetition length.
 
 [Two attachment vertices](IsingCovers3/Junctions.md) extends the half-turn and equality tests recursively to graphs with two branches attached at distinct vertices of a region with trivial transport. A seven-vertex example has two disjoint negative cycles and an earlier zero in the restricted cover.
 
@@ -40,9 +38,8 @@ A [path-tree bound](IsingCovers3/PathTree.md) gives a different sufficient condi
 
 Let $x$ lie above $a$ under $H\to G$. Write $g_{X,v}=\langle\sigma_v\rangle/\tanh h$ in a common field $h$ and expand at $w=\operatorname{sech}^2h=0$. Watanabe's Conjecture 12.11 asks if every coefficient of $g_{H,x}-g_{G,a}$ is nonnegative.
 
-* [Coefficientwise coupling monotonicity](IsingCovers3/HighField.md) gives the current expansion used in these notes. It also proves the rooted comparison for one arbitrary exceptional matching, and the normalized partition-ratio comparison for every double cover.
+* [Current expansions and integer field directions](IsingCovers3/HighField.md) collects inputs for the other notes and treats arbitrary nonnegative integer field weights.
 * [Moment sums](IsingCovers3/MomentSums.md) proves that $(g_{H,x}-g_{G,a})/(1-w)^r$ has nonnegative coefficients for every finite cover, where $r$ is the cycle rank of the connected base minus one, truncated below at zero. In rank two this controls every partial sum. It also gives an individual coefficient range.
-* [The first two unequal moments](IsingCovers3/RootedSeries.md) gives exact leading formulas for arbitrary covers.
 * [Double covers and blocks](IsingCovers3/BlockCovers.md) proves the individual rooted comparison at every order if each block has no two vertex-disjoint cycles that switch sheets. The note also gives the strictness threshold.
 * [Root splitting](IsingCovers3/RootSplitting.md) proves two local operations and a coefficientwise path-tree comparison.
 * [Two or three reconnections](IsingCovers3/Reconnection.md) compares core magnetizations and internal sums at all orders. It includes a counterexample to a pointwise strengthening outside the covering setting.
@@ -66,7 +63,6 @@ Let $x$ lie above $a$ under $H\to G$. Write $g_{X,v}=\langle\sigma_v\rangle/\tan
 
 ## Verification and scope
 
-The proofs are in English. **Lean checks selected lemmas.** The graph-theoretic reductions, analytic proofs and the full computer-assisted theorem have not been formalized end to end. Exact finite checks support the manuscripts and are distinguished from proofs valid in all cases. No peer review or endorsement by the authors of the cited works is implied.
+The proofs are in English. **Lean checks selected lemmas.** The graph-theoretic reductions and analytic proofs have not been formalized end to end. Exact finite checks support the manuscripts and are distinguished from proofs valid in all cases. No peer review or endorsement by the authors of the cited works is implied.
 
 The [analytic verification guide](IsingCovers3/README.md) lists the checks and software versions. SHA256SUMS at the repository root covers the distributed files other than itself. Comments, corrections and independent replications are welcome.
-

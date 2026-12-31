@@ -1,3 +1,0 @@
-'Matching.matching_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Matching.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
-

@@ -9,7 +9,6 @@ Run the programs individually in this directory with Python 3.11 or later, with 
 | Program | Check |
 | --- | --- |
 | [TriangleCertificate.py](TriangleCertificate.py) | Integer polynomial certificates for the triangle inequality |
-| [RootedSeries.py](RootedSeries.py) | Exact leading gaps and counts of lifted sections |
 | [HighFieldCheck.py](HighFieldCheck.py) | Spin polynomials, duplicated currents and the field derivative |
 | [ReconnectionCheck.py](ReconnectionCheck.py) | Two and three copies, including the asymmetric counterexample |
 | [ThetaCheck.py](ThetaCheck.py) | Rooted moments for all three shapes of the rank-two core |
@@ -44,7 +43,6 @@ The checks used Lean 4.33.1. For files with Mathlib imports the local Mathlib re
 | Module | Scope |
 | --- | --- |
 | [HighField.lean](HighField.lean) | Abstract induction from the coefficient identities and sign-preserving integration hypotheses |
-| [Matching.lean](Matching.lean) | One exceptional matching, the algebraic comparison and its cone implication |
 | [Theta.lean](Theta.lean) | Bridge motion, conditional row identities and the two restoration numerators |
 | [Decorated.lean](Decorated.lean) | Spectral comparison with a nonnegative polynomial of arbitrary degree |
 | [PinnedPhase.lean](PinnedPhase.lean) | Trace and differentiated recurrences at a zero of the base |
@@ -69,10 +67,7 @@ The checks used Lean 4.33.1. For files with Mathlib imports the local Mathlib re
 | [CycleTransfer.lean](CycleTransfer.lean) | General transfer recursion for finite words |
 | [RootSplitting.lean](RootSplitting.lean) | Restoration identities and the contribution of a single current component |
 | [Triangle.lean](Triangle.lean) | Polynomial inequality in the triangle proof |
+| [PhaseLift.lean](PhaseLift.lean) | Phase inequalities in the deletion criterion |
 | [PathTree.lean](PathTree.lean) | Scalar and combinatorial steps of the free tree argument |
-| [FiveVertices.lean](FiveVertices.lean) | Intermediate steps of the conditional reduction |
 
 For example, with this directory on LEAN_PATH, run `lean -j 1 -o CycleTransfer.olean CycleTransfer.lean`, then `leanchecker --verbose CycleTransfer`. For Mathlib modules use the corresponding Lake environment and include the module directory on LEAN_PATH. The .log files record the compiler output and the .replay files record successful checker runs. No compiled binaries are distributed.
-
-See [the three-sheeted calculation](../IsingCovers2/README.md) for the independent C programs and three further Lean files used in that part of the project.
-

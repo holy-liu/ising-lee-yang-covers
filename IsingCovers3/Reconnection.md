@@ -121,7 +121,7 @@ For any graph put $b_v=\prod_{e\ni v}e^{-2J_e}$ and let $J_{vu}$ denote the sum 
 $$
  -b_v^2+b_v\sum_{u\ne v} b_u(e^{4J_{vu}}-1).
 $$
-This follows by retaining the terms with one or two minus spins and dividing by the partition function. The $b_v$ are unchanged in this instance. The difference $[w^2]\,(g_{Y,v}-g_{X,v})$ is one eighth of the displayed coefficient for $X$ minus one eighth of that for $Y$, by the change of variables in [RootedSeries.md](RootedSeries.md). Substitution gives
+This follows by retaining the terms with one or two minus spins and dividing by the partition function. The $b_v$ are unchanged in this instance. The difference $[w^2]\,(g_{Y,v}-g_{X,v})$ is one eighth of the displayed coefficient for $X$ minus one eighth of that for $Y$, using $w=4z/(1+z)^2$ and $\tanh h=(1-z)/(1+z)$ with identical linear terms in the two probabilities. Substitution gives
 $$
  [w^2]\,(g_{Y,b_1}-g_{X,b_1})=-3/256,\qquad
  [w^2]\,(g_{Y,b_2}-g_{X,b_2})=93/1024 .
@@ -131,4 +131,3 @@ The sum is positive. The two core vertices have different environments, so this 
 [ReconnectionCheck.py](ReconnectionCheck.py) checks this example and the inequalities of (1) through order 18 by rational arithmetic on 32 instances. The [output](ReconnectionCheck.log) concerns only the finite checks. The analytic proof establishes (1) at all orders.
 
 [W] Yusuke Watanabe, [*A Covering Conjecture for the First Lee–Yang Zero of the Ferromagnetic Ising Model*](https://arxiv.org/pdf/2612.02542), arXiv:2612.02542, v1.
-

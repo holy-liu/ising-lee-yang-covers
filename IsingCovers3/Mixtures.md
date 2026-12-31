@@ -117,7 +117,7 @@ At successive double-cover steps add the identities, multiplying each gap by the
 
 ## 5. A spectral count in common field
 
-Here is a probabilistic consequence of the partition-ratio sign in [HighField.md, Section 5](HighField.md). We use a different variable, $w=\operatorname{sech}^2 h$, and the common-field normalized polynomial
+Here is a probabilistic consequence of the partition-ratio sign in [Kazeshima, double-cover quotient](https://github.com/Kazeshima/solved-problems/tree/77e1c03e8180e4c69050f449edc698a1ba57ed3e/problems/ising-cover-responses). We use a different variable, $w=\operatorname{sech}^2 h$, and the common-field normalized polynomial
 $$
        P_B(w)=\prod_j(1-\rho_{B,j}w)
 $$

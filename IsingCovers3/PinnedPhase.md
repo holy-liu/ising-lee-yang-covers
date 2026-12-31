@@ -2,7 +2,9 @@
 
 *Analytic manuscript · 30 December 2026 · Preliminary*
 
-[Watanabe, Conjecture 12.1](https://arxiv.org/pdf/2612.02542) asks for an additional quarter turn at every vertex of a connected nontrivial graph cover. This note proves the phase comparison and an equality criterion in classes of double covers. For cyclic repetitions of a single cut it gives the exact phase and counts the zeros up to the base zero, for arbitrary repetition length.
+[Watanabe, Conjecture 12.1](https://arxiv.org/pdf/2612.02542) asks for an additional quarter turn at every vertex of a connected nontrivial graph cover. This note proves the phase comparison and an equality criterion in classes of double covers. For cyclic repetitions of a single cut it gives the exact phase at the base zero, for arbitrary repetition length.
+
+**Prior work.** [Kazeshima](https://github.com/Kazeshima/solved-problems/tree/77e1c03e8180e4c69050f449edc698a1ba57ed3e/problems/ising-cover-responses) proves the pinned comparison and equality test when deletion leaves no two disjoint negative cycles, and gives the zero counts for a single exceptional matching. Here the components can pass different tests. The cyclic calculation below is included for the value of the phase at each marked site.
 
 ## 1. Results
 
@@ -41,7 +43,7 @@ $$
                    &m\text{ even},
  \end{cases} \tag{2}
 $$
-where $\Delta$ is a positive determinant defined in Section 5 and is evaluated at $y=t_G\mathbf1$. The arctangent is in $[0,\pi/2)$. It vanishes precisely at $v=a$ and at vertices whose deletion in $X$ separates $p$ from $q$. There are exactly $\lfloor m/2\rfloor$ distinct zeros in $(0,t_G)$, and $t_G$ itself is a zero exactly when $m$ is odd.
+where $\Delta$ is a positive determinant defined in Section 5 and is evaluated at $y=t_G\mathbf1$. The arctangent is in $[0,\pi/2)$. It vanishes precisely at $v=a$ and at vertices whose deletion in $X$ separates $p$ from $q$.
 
 This includes connected covers that are trivial away from a single edge matching. Split off the incidence of that edge at one endpoint. The edge cannot be a bridge for a connected cover of this form. The statement is for a cyclic repetition of the indicated cut, without a claim about arbitrary cyclic monodromy.
 
@@ -73,7 +75,7 @@ $$
  \qquad S=\bigcup_{U\in\mathcal A}U. \tag{4}
  \end{aligned}
 $$
-The sums are over families of disjoint nonempty sets, including the empty family. A set of positive weight contains a negative cycle, and every negative cycle has a vertex set of positive weight. These are the two forms of the even-current identity [W, Theorem 4.2](https://arxiv.org/pdf/2612.02542). See also [HighField.md, Section 5](HighField.md). For the first form expand each signed connected current weight as its unsigned value less the difference, and for the second do the reverse. Only negative connected even currents give a difference. They have opposite spins at each occupied pair, cancelling all fields there, so the constants are independent of $z$. The unselected region restores the full partition of the chosen reference system. All steps are finite spin identities with absolutely convergent edge expansions, valid for complex fields.
+The sums are over families of disjoint nonempty sets, including the empty family. A set of positive weight contains a negative cycle, and every negative cycle has a vertex set of positive weight. These are the two forms of the even-current identity [W, Theorem 4.2](https://arxiv.org/pdf/2612.02542). See also [HighField.md, Section 4](HighField.md). For the first form expand each signed connected current weight as its unsigned value less the difference, and for the second do the reverse. Only negative connected even currents give a difference. They have opposite spins at each occupied pair, cancelling all fields there, so the constants are independent of $z$. The unselected region restores the full partition of the chosen reference system. All steps are finite spin identities with absolutely convergent edge expansions, valid for complex fields.
 
 ## 3. A phase comparison for one component
 
@@ -144,7 +146,7 @@ Until the ratio reaches $1/4$ the eigenvalues are positive real, possibly equal,
 $$
                  F_{H_m}(\pi^*y)=2\Delta^{m/2}\cos(m\theta). \tag{9}
 $$
-The number of zeros claimed in Theorem 2 follows by counting the odd multiples of $\pi/(2m)$ in the open interval. In the odd case the endpoint is a zero, hence the pinned phase there is exactly $m\pi/2$ by strict increase.
+For the phase calculation we count the odd multiples of $\pi/(2m)$ in the open interval. In the odd case the endpoint is a zero, hence the pinned phase there is exactly $m\pi/2$ by strict increase.
 
 For $m$ even the pinned phase lies in $((m-1)\pi/2,(m+1)\pi/2)$ at $t_G$. Differentiating (9) in an individual base angle there gives
 $$

@@ -1,4 +1,0 @@
-'FiveVertices.lifted_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FiveVertices.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FiveVertices.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FiveVertices.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]

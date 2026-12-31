@@ -1,3 +1,0 @@
-'RootedFour.one_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RootedFour.strict_four' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RootedFour.clear_block' depends on axioms: [propext, Classical.choice, Quot.sound]

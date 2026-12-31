@@ -36,7 +36,7 @@ $$
  \delta_k>0 \quad(d_1\le k\le d_3,\ k<\infty).
  \tag{2}
 $$
-In particular $b_*\le2$ gives the full comparison (LT) at the specified root. One can replace $d_3$ in (2) by the size of a smallest connected vertex set containing $a$ that induces cycle rank at least two, a possibly smaller cutoff. The parameter $d_1$ agrees with the minimum size of a connected obstruction in [RootedSeries.md](RootedSeries.md). Indeed lift a spanning tree uniquely through $x$. Its section extends to every edge in that support precisely when all the remaining edges match.
+In particular $b_*\le2$ gives the full comparison (LT) at the specified root. One can replace $d_3$ in (2) by the size of a smallest connected vertex set containing $a$ that induces cycle rank at least two, a possibly smaller cutoff. The parameter $d_1$ agrees with the minimum size of a connected obstruction in [Kazeshima's first-discrepancy formula](https://github.com/Kazeshima/solved-problems/tree/77e1c03e8180e4c69050f449edc698a1ba57ed3e/problems/ising-cover-responses). Indeed lift a spanning tree uniquely through $x$. Its section extends to every edge in that support precisely when all the remaining edges match.
 
 The exponent in (1) matters. When it is positive this assertion alone does not give the moment-by-moment comparison of [W, Conjecture 12.11]. In particular the factor may have a pole at $w=1$, before the Lee–Yang poles of interest.
 
@@ -120,4 +120,3 @@ For example, the first possible difficulty in (6) arises from a product of three
 [ExplorationCheck.py](ExplorationCheck.py) tests the full numerator identity before taking Taylor coefficients, using direct spin enumeration as the comparison and a separate sum over paired-spin explorations. The [log](ExplorationCheck.log) covers 19 examples with two to six sheets, residual odd sets of cardinalities one through seven, and a further 323 summed coefficient checks. These are finite consistency checks.
 
 [W] Yusuke Watanabe, [*A Covering Conjecture for the First Lee–Yang Zero of the Ferromagnetic Ising Model*](https://arxiv.org/pdf/2612.02542), arXiv:2612.02542, v1.
-

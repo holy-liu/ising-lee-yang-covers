@@ -62,7 +62,7 @@ $$
 $$
 This is the infinite-coupling formula. Both inverse factors have nonnegative coefficients.
 
-If $p',q'$ belong to different components, their individual series dominate the base series. Indeed every connected cover of a unicyclic graph can be labelled with one exceptional matching, so [HighField.md, Theorem 2](HighField.md) applies. For independent inputs the left side is $F_1(g_p',g_q')$ where $F_t(a,b)=(a+t b)/(1+t z ab)$. By [RootSplitting.md, Section 1](RootSplitting.md) this is at least $F_1(g_p,g_q)$ coefficientwise. Subtracting the right side of (3) from this last expression gives a nonnegative term with numerator $N\chi_{pq}$. Hence it suffices to consider one connected cyclic lift $X_m$ containing both leaves.
+If $p',q'$ belong to different components, their individual series dominate the base series. Indeed every connected cover of a unicyclic graph can be labelled with one exceptional matching, so [Kazeshima, one exceptional matching](https://github.com/Kazeshima/solved-problems/tree/77e1c03e8180e4c69050f449edc698a1ba57ed3e/problems/ising-cover-responses) applies. For independent inputs the left side is $F_1(g_p',g_q')$ where $F_t(a,b)=(a+t b)/(1+t z ab)$. By [RootSplitting.md, Section 1](RootSplitting.md) this is at least $F_1(g_p,g_q)$ coefficientwise. Subtracting the right side of (3) from this last expression gives a nonnegative term with numerator $N\chi_{pq}$. Hence it suffices to consider one connected cyclic lift $X_m$ containing both leaves.
 
 For the path $P$ use the matrix $T_P$ of partition sums indexed by its starting and ending spins. Put
 $$

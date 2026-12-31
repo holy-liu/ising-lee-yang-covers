@@ -124,40 +124,4 @@ $$
 
 Pass to $t=T$ by continuity of the full pinned phases. This avoids requiring strict first-region membership of any deletion at the endpoint. The right side becomes $m\pi/2$. But Lemma 2.28 of Watanabe gives $\Psi_{H,S}(T)<m\pi/2$ for $m\ge2$ and $T\le t_H$. This proves strictness in each nontrivial component. Taking the minimum of the component first zeros proves the theorem also for disconnected covers.
 
-## 5. Three sheets over the complete bipartite graph with parts of size three and four
-
-The graph $K_{3,4}$ is singled out by Watanabe's Remark 7.26. Scott Schubr's [edition 3, 25 December 2026](https://research.luminaryoddities.org/LO-2026-0437/v/3/files/first_lee_yang_zeros_three_sheeted_covers_k34_ed3.pdf) verifies five-parameter families on all connected three-sheeted covers and six-parameter families on certain classes. Here we keep all twelve edge couplings independent and restrict the combinatorial type of the cover.
-
-| Monodromy | Trivial after deletion | Additional by Lemma 1 | Additional by Lemma 2 | Outside this test |
-| --- | ---: | ---: | ---: | ---: |
-| Cyclic of order three | 4 | 0 | 7 | 2 |
-| Symmetric group on three letters | 5 | 33 | 14 | 47 |
-| Total | 9 | 33 | 21 | 49 |
-
-For the 63 classes in the first three columns Theorem A gives the strict inequality **for all twelve independent positive edge couplings and all nonzero nonnegative directions**. Of these 63, nine already fall under Watanabe's Proposition 2.30. The last column only denotes a limitation of this test.
-
-**Reproducible enumeration.** Order the rows $u,v,w$ and columns $a,b,c,d$. Each edge is labelled by a permutation carrying row sheets to column sheets. By independent relabelling of fibres on the spanning tree consisting of the first row and first column, their labels may all be made identities. The other six labels form a word in row-major order, with digits 0 through 5 denoting the permutations of $(0,1,2)$ in lexicographic order. The remaining gauge freedom is simultaneous conjugation. A class key is the word prefixed with p, minimized over row and column permutations, renormalization, and simultaneous conjugation. There are $6^6=46656$ normalized words, of which 46466 give transitive actions. The graph has 112 connected cover classes up to lifting base automorphisms. This agrees with Schubr's count.
-
-The [deletion table](deletions.csv) supplies a vertex for every successful class. For a split witness it also records the splitting vertex and the two transports to its fibre. To verify such a witness, delete both named vertices. Propagate three labels from a starting fibre along paths, checking consistency. On reinstating the splitting vertex the distinct maps from those transported labels to its fibre must number at most two. Relabelling the splitting vertex makes one map the identity. The other is a 3-cycle in the connected cases listed under split.
-
-The enumeration is secondary to the analytic theorem. A witness suffices for any one cover, and no enumeration is needed for a cover of a different base.
-
-## 6. Reproduction and limitations
-
-* [orbits.py](orbits.py) generates the normalized cover classes and [orbit data](orbits.csv). [split_test.py](split_test.py) tests normal forms.
-* [classify.py](classify.py) independently recomputes the component sizes by graph traversal and verifies the two transports by section propagation. See [counts](classify.log).
-* [PhaseLift.lean](PhaseLift.lean) checks the rotated sine inequality, a continuous-argument lemma and the summation of the component bounds. These are scalar steps of the proof. The Ising expansion, phase formulas, trace factorization, applicability to covers and enumeration have not been formalized in Lean.
-* [boundary.py](boundary.py) is an independent check of the preceding research note's two-terminal version of the double-cover identity. It evaluates both sides by different sums for 136 exact tests. Theorem A itself only needs Watanabe's original identity.
-
-Use Python 3.11 or later, with assertions enabled. The Lean check uses Lean 4.33.1 and Mathlib revision `0df444a360eaa60ab8c11dca51a86af692955474`.
-
-~~~sh
-python orbits.py
-python split_test.py
-python classify.py
-python boundary.py
-lean -o PhaseLift.olean PhaseLift.lean
-~~~
-
-The proofs given here do not settle the general covering conjecture. No external review or priority determination is claimed.
-
+**Verification.** [PhaseLift.lean](PhaseLift.lean) checks the rotated sine inequality, a continuous-argument lemma and the summation of component bounds. The graph and Ising arguments are analytic.

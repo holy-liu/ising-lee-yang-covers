@@ -97,7 +97,7 @@ Apply (5) and remove the other spine edges as there. At the now unused sites of 
 
 ## 5. Strictness
 
-In common field count the size of an obstruction in a branch excluding its zero-field entrance. We show by the same induction that such an obstruction of size $s$ gives a gap strictly positive at every degree from $s$ on at that entrance. We need only the lower bound. Vanishing before the first obstruction in the full graph is [RootedSeries.md, Theorem 1](RootedSeries.md).
+In common field count the size of an obstruction in a branch excluding its zero-field entrance. We show by the same induction that such an obstruction of size $s$ gives a gap strictly positive at every degree from $s$ on at that entrance. We need only the lower bound. Vanishing before the first obstruction in the full graph is [Kazeshima's first-discrepancy formula](https://github.com/Kazeshima/solved-problems/tree/77e1c03e8180e4c69050f449edc698a1ba57ed3e/problems/ising-cover-responses).
 
 In (6) a simple path in $P$ from $u$ to $v$ with $k$ common-field sites and the rest zero-field gives a strictly positive coefficient at degree $k$ in $\chi_{P;uv}$. Use the connected-current expansion of [HighField.md, (4) and Section 3a](HighField.md), with one unit of multiplicity along the path and none elsewhere. This includes a singleton when $u=v$. The reciprocal factors in (6) have positive constant terms.
 

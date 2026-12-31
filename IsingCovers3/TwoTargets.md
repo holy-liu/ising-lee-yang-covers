@@ -82,7 +82,7 @@ The two deletion ratios have nonnegative coefficients in product. In (1) the fie
 
 ## 4. The first strict order
 
-Vanishing below the first obstruction size follows from [RootedSeries.md, Theorem 1](RootedSeries.md). Suppose $r<\infty$ and choose a smallest obstructed connected subgraph $K$ through $b$. It contains $a$ since the restriction off $a$ is trivial. Let $U$ be the vertices in the component of $b$ in $K-a$. All are in $D$, and their lifts are forced into the chosen copy by connectivity.
+Vanishing below the first obstruction size follows from [Kazeshima's first-discrepancy formula](https://github.com/Kazeshima/solved-problems/tree/77e1c03e8180e4c69050f449edc698a1ba57ed3e/problems/ising-cover-responses). Suppose $r<\infty$ and choose a smallest obstructed connected subgraph $K$ through $b$. It contains $a$ since the restriction off $a$ is trivial. Let $U$ be the vertices in the component of $b$ in $K-a$. All are in $D$, and their lifts are forced into the chosen copy by connectivity.
 
 If the edges of $K$ from $U$ to $a$ reach two different targets $s,r'$ there, select them both in (5). In common field $1-C_{sr'}$ has a strictly positive linear coefficient. Indeed a configuration with exactly one minus spin at either of the two vertices gives a positive first-order disagreement weight in $e^{-2h}=w/4+O(w^2)$. Also $g_{X,a}(0)=1$. In (7) after removing $w^{|U|}$ at least one normalized deletion ratio is strictly positive at every degree since at least one positive edge is cut. This uses [HighField.md, Theorem 1](HighField.md) in common field. Thus the last term of (6) gives strict positivity at every order starting at $|U|+1\le r$.
 

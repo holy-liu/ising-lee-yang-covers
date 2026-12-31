@@ -23,13 +23,7 @@ The inequality is strict if and only if some vertex $v$ with $\lambda_v>0$ has a
 $$
 t_H(\pi^*\lambda)<t_G(\lambda).
 $$
-It is enough that one root and one lift work for the specified direction. In particular the strict comparison holds simultaneously for **all** nonzero nonnegative directions if
-$$
-\operatorname{girth}(H)>2L(G,u),
-$$
-where $L(G,u)$ is the maximum length of a simple path starting at $u$. In this condition $2(|V(G)|-1)$ always suffices in place of $2L$. There is no restriction on the number of sheets. A parallel pair counts as a cycle of length two.
-
-For example, for $K_{3,4}$ take a degree-four root. A simple path from this side has length at most five, so girth at least twelve in the cover suffices. This statement concerns covers of arbitrary degree. The [three-sheeted theorem](../IsingCovers2/K34.md) uses a different method and has no girth hypothesis.
+It is enough that one root and one lift work for the specified direction. For related results on locally sparse lifts, see [Cao and Xiao](https://doi.org/10.5281/zenodo.25270017).
 
 **Theorem 3 (complex fields).** If $t_{T(G,u)}(\lambda_T)>1$, then $Z_G(h)\ne0$ for every complex field with $|\operatorname{Im}h_v|\le\lambda_v$, with arbitrary real parts. A bound on the argument of a rooted ratio is proved in Section 5.
 
@@ -92,7 +86,7 @@ Conversely, if all simple paths from $u$ to positive vertices are unique, their 
 
 Deleting terminal subtrees with zero direction changes the partition function by a positive constant. Under the injectivity assumption the pruned tree embeds in $H$ with the correct couplings and fields, so $t_H\le t_T$ by coupling monotonicity. In the multiple-path case Theorem 1 is strict. In the unique-path case the pruned tree contains only one lift of each vertex with positive direction. Since $m>1$, a vertex with positive direction has been omitted. Strict decrease follows by [W, Lemma 2.23] on deleting one such omitted vertex from $H$, followed by ordinary deletion monotonicity down to the embedded tree.
 
-A collision between two lifted simple paths from $x$ would give two different simple paths with the same endpoints in $H$. Their union contains a cycle of length at most the sum of their lengths. This proves the girth criterion. $\square$
+$\square$
 
 ## 5. A zero-free domain with unrestricted real parts
 
@@ -139,10 +133,3 @@ Z_X(h+iy)^2\operatorname{Cov}_{h+iy}(\sigma_v,\sigma_w)
 =\sum_{U\supseteq\{v,w\}} d_{vw}(U) Z_{X-U}(h+iy)^2,\quad d_{vw}(U)\ge0.
 $$
 To see this directly, take two replicas with the same field and use half the product of the two spin differences at $v,w$. Set $p=(\sigma+\tau)/2$, $q=(\sigma-\tau)/2$. The difference product contributes $2q_vq_w$. Expand $\prod_{ab}\exp(2J_{ab}q_aq_b)$ in nonnegative integer powers. Occupied vertices have $p=0$, the field drops out, and summing the $q$ signs gives nonnegative coefficients. The remaining spins sum to $Z_{X-U}^2$. For $v=w$ one may use $1-\langle\sigma_v\rangle^2$ and $2q_v^2$ in the same argument. By the coupling and angle monotonicity in [W, Lemma 7.5], on the real-field box $[0,r+s]$ the induced-subgraph phases lie between zero and the full phase, which is at most $\pi/2$. Thus the imaginary parts after division are nonpositive. Integrate the mixed derivative of $\alpha_X(ar+bs;y)$ on $0\le a,b\le1$ to obtain (6).
-
-**A consequence for arbitrary sheet counts over $K_{3,4}$.** Choose a degree-three vertex $u$ and a lift $x$. In the covering restricted to $G-u=K_{3,3}$, suppose that every component meeting two or more neighbours of $x$ is a one-sheeted copy. Components meeting at most one neighbour are unrestricted. Then the strict first-zero comparison holds for a connected nontrivial cover, for all couplings and directions.
-
-Indeed a failure gives a rooted inversion with root $u$, lift $x$ and angles on the other three degree-three vertices, by [Schubr, Lemmas 5–6 and Proposition 8, proof of the reduction](https://research.luminaryoddities.org/LO-2026-0437/v/3/files/first_lee_yang_zeros_three_sheeted_covers_k34_ed3.pdf). These descent lemmas concern finite covers and do not require the sheet count in the computational part of that paper. Delete all incident edges of the other lifts of $u$. By [W, Lemma 7.1] the magnetization at $x$ can only decrease, so the inversion persists. The pinned phase at $x$ is the sum of contributions from the components of the restriction, each with its own group of incident edges. A one-sheeted component gives exactly the phase of that group on $G-u$. For a group of size one the phase is $\arctan(\tanh J_e M_{L,v})$ and is at least its counterpart on $G-u$, by inversion-freeness of the simple six-vertex base [W, Proposition 7.23(b)]. The corresponding neighbour angle is zero. By (6) these base contributions sum to at least the pinned phase at $u$ with all three incident edges. That phase is below $\pi/2$ by the first-region condition. Both final pinned phases are below $\pi/2$, so taking tangents contradicts inversion.
-
-This criterion does not require long cycles throughout the cover. It can hold even when the part above $K_{3,3}$ contains components of large degree and short cycles. It leaves the general case in which several contacts from the same lift enter a nontrivial component.
-

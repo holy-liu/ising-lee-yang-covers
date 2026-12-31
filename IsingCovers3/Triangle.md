@@ -38,7 +38,7 @@ $$
 $$
 because $\frac{d}{dt} f(B+t,D+t)=\tanh(B+D+2t)\le1$. An empty exterior gives the same bound directly. For $p=q$ the base covariance is zero. For $\{p,q\}=\{i,j\}$ keep only the summand from $x,z$ to obtain the lower bound $1-C(x,z)^2\ge1-C_\Delta(i,j)^2$. It remains to prove the case $i,k$, since $j,k$ follows by swapping the two fixed spins.
 
-For this case, successively delete or contract every edge not incident with $x,z$, each time choosing the endpoint giving the smaller covariance. This can only lower $\Gamma(xz;S_iS_k)$. Indeed, conditioning on the product of the two spins on the edge, the covariance is affine in the probability $p$ of agreement plus $p(1-p)\Delta_1\Delta_2$, where $\Delta_1,\Delta_2$ are differences of the conditional means of the two observables. These differences are nonnegative by Griffiths, and the two conditional distributions do not depend on the strength of this edge. Hence the minimum is attained with the edge deleted or the endpoints identified. After identifications keep the original multiplicities in $S_i,S_k$. This is the exterior-edge lemma in [FiveVertices.md, Section 6](FiveVertices.md).
+For this case, successively delete or contract every edge not incident with $x,z$, each time choosing the endpoint giving the smaller covariance. This can only lower $\Gamma(xz;S_iS_k)$. Indeed, conditioning on the product of the two spins on the edge, the covariance is affine in the probability $p$ of agreement plus $p(1-p)\Delta_1\Delta_2$, where $\Delta_1,\Delta_2$ are differences of the conditional means of the two observables. These differences are nonnegative by Griffiths, and the two conditional distributions do not depend on the strength of this edge. Hence the minimum is attained with the edge deleted or the endpoints identified. After identifications keep the original multiplicities in $S_i,S_k$.
 
 The remaining vertices outside $x,z$ are now conditionally independent given $x,z$. Call them hubs. For hub $\ell$ let $u_\ell,v_\ell$ be its couplings to $x,z$, respectively, and use subscripts $\ell$ for $a,b,f$ evaluated there. In this reduced system put
 $$
@@ -125,9 +125,12 @@ Finally $(1+r)^2\le(1+rc)(1+r/c)$ follows from $r(1-c)^2\ge0$, and $0\le1-y^2\le
 
 Consider three row vertices and arbitrary pair interactions between them, with parallel edges allowed. Attach two further vertices $b,c$, each joined to at most two **distinct** rows by one edge per neighbour and with no edge between $b,c$. Allow other unmarked three-row stars, with a single edge to each row. Take any finite cover, and fix $x$ over $i$, $z$ over $j$.
 
-**Corollary.** The inequality (F) of [FiveVertices.md](FiveVertices.md) holds in this setting.
+**Corollary.** Writing $H\to G$ for the cover and $S_b,S_c$ for the sums of spins over the indicated fibres, at zero field we have
+$$
+\operatorname{Cov}_H(\sigma_x\sigma_z,S_bS_c)
+\ge \operatorname{Cov}_G(\sigma_i\sigma_j,\sigma_b\sigma_c).
+$$
 
 **Proof.** Eliminate the unmarked stars by the zero-field star-triangle identity, then eliminate $b,c$ and their fibres. Each resulting interaction joins distinct row types with matching transported weights. The two conditional means are nonnegative linear combinations of their neighbouring row spins, with coefficients $a,b$ from Section 2 (a missing edge has coupling zero). Each chosen incident edge matches the entire column fibre bijectively to the corresponding row fibre. Hence after summation each conditional mean is the same linear combination of row sums as on the base. The two marks are conditionally independent given all rows. Expanding their product and applying (1) term by term yields the assertion. $\square$
 
 For a degree-three marked vertex the conditional mean generally has a nonzero cubic term. Section 4 does not address that case.
-
